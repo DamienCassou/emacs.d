@@ -71,6 +71,7 @@
         org-end-of-line
         org-force-self-insert
         org-kill-line
+        org-open-line
         org-self-insert-command
         org-transpose-words
         org-yank
