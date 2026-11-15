@@ -1312,7 +1312,8 @@ because slides don't change their ID all the time."
             org-caldav-files '()
             org-icalendar-timezone "Europe/Berlin"
             org-caldav-sync-changes-to-org 'all
-            org-caldav-delete-calendar-entries 'always)
+            org-caldav-delete-calendar-entries 'always
+            org-caldav-delete-org-entries 'always)
 
     (defun my/org-caldav-archive-year (year)
       "Archive a given year in my calendar."
