@@ -66,7 +66,9 @@
 (progn ; `files'
   (setopt make-backup-files nil)
   (setopt version-control 'never)
-  (setopt trusted-content `(,(abbreviate-file-name (expand-file-name "lib/ghelstack/" user-emacs-directory)))))
+  (setopt trusted-content
+          `(,(abbreviate-file-name (expand-file-name "lib/ghelstack/" user-emacs-directory))
+            "~/personal/NextCloud/licorne.ninja/ledger/accounting.hledger")))
 
 (progn ; `filelock'
   (setopt create-lockfiles nil))
